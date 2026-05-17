@@ -4,32 +4,9 @@
 
 # Diego P. Chelmick
 
-<!--
-Aprendiendo backend, IA local y arquitectura software.
-
-## Stack actual
-- Python
-- FastAPI
-- PostgreSQL
-- Docker
-- Git / GitHub
-- WSL + Warp
-
-## Proyectos
-- Proyecto web local experimental
-- Herramientas IA local con Ollama
-- Sistemas de mapas / worldbuilding
-
-## Aprendiendo ahora
-- Testing
-- CI/CD
-- Arquitectura limpia
-
-# Python Backend Lab
-
 Repositorio de aprendizaje y construcción de software.
 
-Objetivos actuales:
+## Objetivos actuales:
 
 - consolidar Python intermedio
 - dominar Git/GitHub
@@ -39,13 +16,13 @@ Objetivos actuales:
 
 ## Stack actual
 
-- Python
+- Markdown
 - Bash
+- Python
 - Git
 - GitHub
-- WSL
-- Warp
-- VSCode
+- WSL con Warp
+- VSCode + IA
 
 ## Explorando
 
@@ -53,7 +30,9 @@ Objetivos actuales:
 - PostgreSQL
 - Docker
 - testing
+- Diseño asistido por IA
 
+<!--
 ## Contenido
 
 notes/ → documentación personal
