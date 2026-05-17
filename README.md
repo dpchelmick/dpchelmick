@@ -6,14 +6,6 @@
 
 Repositorio de aprendizaje y construcción de software.
 
-## Objetivos actuales:
-
-- consolidar Python intermedio
-- dominar Git/GitHub
-- mejorar terminal + WSL
-- introducir backend moderno
-- aprender diseño asistido por IA
-
 ## Stack actual
 
 - Markdown
